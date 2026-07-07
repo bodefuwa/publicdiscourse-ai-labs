@@ -1,1 +1,0 @@
-{"question": "What is OpenShift Virtualization?", "expected_sources": ["openshift-virt-overview"], "answer_must_mention": ["virtual machines", "containers"]}

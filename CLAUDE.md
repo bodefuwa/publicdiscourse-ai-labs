@@ -1,10 +1,9 @@
 # Project Context
 
-This repository contains AI labs and production demos for:
+This repository contains AI labs and production demos for **Public Discourse AI**:
 
 - Lasvue: Lagos State data portal and civic data assistant
 - Pollit: public discourse and election information suite
-- OpenShift Almanac: OpenShift learning, migration, and platform engineering assistant
 
 ## Stack
 
@@ -20,17 +19,14 @@ This repository contains AI labs and production demos for:
 
 - Never commit secrets.
 - Never fabricate citations.
-- Every RAG answer must cite retrieved sources.
-- Pollit must remain neutral, factual, and non-persuasive.
-- OpenShift Almanac answers must distinguish official Red Hat documentation from community guidance.
+- Every answer must cite retrieved or web sources.
+- Pollit must remain neutral, factual, and non-persuasive — never endorse
+  candidates, parties, policies, or ballot choices.
 - All generated code must pass lint, tests, and type checks.
 
 ## Repo Layout
 
-- `labs/01-llm-foundations/` — data → tokenizer → tiny Transformer → decoding
-- `labs/02-post-training-evals/` — SFT, LoRA, reward models, DPO/PPO concepts, eval harness
-- `labs/04-rag-support-chatbot/` — production-style RAG assistant (OpenShift Almanac first)
 - `labs/05-ask-the-web-agent/` — Perplexity-style cited web research agent
 - `labs/06-deep-research-agent/` — multi-step research with verification and reports
-- `labs/07-multimodal-generation-agent/` — image/diagram/storyboard content studio
-- `.claude/`, `scripts/` — Lab 03: the agentic engineering control plane (this file is part of it)
+- `labs/07-multimodal-generation-agent/` — civic graphics content studio
+- `.claude/`, `scripts/` — Lab 03: the agentic engineering control plane
